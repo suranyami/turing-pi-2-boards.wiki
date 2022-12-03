@@ -1,4 +1,4 @@
-What we know so far:
+# What we know so far
 
 * RK3588 RockChip arm64
 * 8-core CPU
@@ -7,3 +7,11 @@ What we know so far:
 * NPU: 6 TOPS
 * RAM: 2GB, 4GB, 8GB, 16GB LPDDR4
 * eMMC: 32GB, 64GB, 128GB
+
+## OS Compatibility
+
+### Armbian
+
+No specific release yet, since the boards are not available yet.
+
+Presumably, `Generic Arm 64` build will work to some degree on launch day?
